@@ -1,14 +1,22 @@
 class Hench < Formula
   desc "Run headless coding agents in the background, with a pane to watch each"
   homepage "https://github.com/umayr/hench"
-  url "https://github.com/umayr/hench/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "c6b735956970c0cf15a8ff1dc500f2af565bda82a1e50c9ec1606717e76630e0"
+  url "https://github.com/umayr/hench/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "20ca4693f8dc5c8ef04556bcb96e455bd579ea99b171417cd589ae9ca0462ff4"
   license "MIT"
 
   depends_on "go" => :build
 
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=#{version}")
+  end
+
+  def caveats
+    <<~EOS
+      Two keys in hench use other programs, which are optional:
+        search transcripts:      brew install fzf
+        open a worker's folder:  brew install lazygit (or tig)
+    EOS
   end
 
   test do
