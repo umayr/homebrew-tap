@@ -1,8 +1,8 @@
 class Hench < Formula
   desc "Run headless coding agents in the background, with a pane to watch each"
   homepage "https://github.com/umayr/hench"
-  url "https://github.com/umayr/hench/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "f83c2eeccdc3fc7d626c5b00480515a4cf582eb0a4177f5a45dcaeb1207399c4"
+  url "https://github.com/umayr/hench/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "eb37c62910f773a6e7191062d4321f63afc670576a11d490f15b69ca2ea11165"
   license "MIT"
 
   depends_on "go" => :build
